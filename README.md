@@ -58,7 +58,7 @@ Training times were measured on a single CPU and are indicative only.
 | Classes | World, Sports, Business, Sci/Tech, perfectly balanced |
 | Fields | `label`, `title` (≈ 7 words), `description` (≈ 31 words) |
 
-The notebook downloads the data automatically. If the Hugging Face Hub is unavailable, it falls back to a GitHub CSV mirror of the same corpus.
+The notebook downloads the data automatically. It tries the Hugging Face Hub first and falls back to a GitHub CSV mirror of the same corpus; the reported results come from a run that used the GitHub mirror.
 
 ## Methodology
 
